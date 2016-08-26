@@ -1,0 +1,1 @@
+Held our first group meeting
