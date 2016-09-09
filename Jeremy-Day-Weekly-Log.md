@@ -1,2 +1,8 @@
+### September 9th, 2016
+Met and determined the steps we needed to take to progress to the next milestone. We decided on our personas, I am assigned to build the persona for the individual who is in the grocery store and is quickly looking for recipes for ingredients they like. We also discussed potential name changes for the app; some variation on 'whisk' seemed to be popular. We also now have access to a University edition of a recipes/food API, so now we have most of our technology questions answered.
+
+### September 2nd, 2016
+No meeting due to the hurricane. We communicated via slack and decided to use Xamarin studio to build the app.
+
 ### August 26th, 2016
 Had first meeting and introductions. Briefly discussed technology stacks and ideas, and planned future meeting times.
