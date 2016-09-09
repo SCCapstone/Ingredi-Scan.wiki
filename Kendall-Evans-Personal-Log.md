@@ -1,7 +1,8 @@
 #September 9, 2016
 
 Assigned tasks for identifying personas.
-My assigned persona is the broke college student looking to save money on groceries
+My assigned persona is the broke college student looking to save money on groceries.
+Discussed changing the name of the app.
 
 
 # September 2, 2016
