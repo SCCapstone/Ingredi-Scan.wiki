@@ -1,4 +1,3 @@
-![Test](http://watermarked.cutcaster.com/cutcaster-photo-100137541-Male-college-student-on-campus.jpg)
 #September 9, 2016
 
 Assigned tasks for identifying personas.
