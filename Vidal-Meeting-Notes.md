@@ -6,7 +6,7 @@ App to scan food item, pops up recipes with item,
 
 Personas turned in, look good.
 
-Found https://spoonacular.com/ and got academic license to API.
+Found https://spoonacular.com/ and got academic license to API. Good.
 
 https://firebase.google.com/
 
