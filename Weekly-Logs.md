@@ -1,1 +1,0 @@
-Weekly logs for all team members.
