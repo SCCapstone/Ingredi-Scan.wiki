@@ -1,3 +1,6 @@
+# September 16, 2016
+In this meeting we went over platforms and discussed what we would use, and we discussed the rough designs for the next milestone. I was assigned to create one of the three rough design sketches that we will submit. 
+
 # September 9, 2016
 We divvied up three personas between the four of us, and decided to start working on design. Discussed progressing to the next milestone, as well as a possible name change. 
 
