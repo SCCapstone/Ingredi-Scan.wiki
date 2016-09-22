@@ -1,1 +1,1 @@
-![](http://imgur.com/gallery/sbA6S)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/sbA6S"><a href="//imgur.com/sbA6S">Rough Design 3</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
