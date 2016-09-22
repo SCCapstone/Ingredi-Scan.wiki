@@ -1,1 +1,1 @@
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/sbA6S"><a href="//imgur.com/sbA6S">Rough Design 3</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![scan 18](https://cloud.githubusercontent.com/assets/10067475/18733577/21ffba5e-803a-11e6-9fa2-fdbe343395c1.jpeg)
