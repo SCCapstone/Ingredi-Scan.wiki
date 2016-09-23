@@ -1,3 +1,6 @@
+# September 23, 2016
+Today we reviewed our rough designs and decided on a general style or "flow" to use in creating our detailed design. We decided on definite functions of our app, possible colorblind friendly color schemes, components of the main screen, and other details. We each downloaded Justinmind to begin our detailed design and figured out how to share our prototypes with each other.
+
 # September 16, 2016
 In this meeting we went over platforms and discussed what we would use, and we discussed the rough designs for the next milestone. Looked over the recipe API that we will be using. I was assigned to create one of the three rough design sketches that we will submit. 
 
