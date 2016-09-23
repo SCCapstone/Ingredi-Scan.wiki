@@ -1,6 +1,6 @@
 ### September 23rd
 
-Met to discuss detailed design.
+Met to discuss detailed design. Decided on Justintime for the wireframe.
 
 ### September 16th
 
