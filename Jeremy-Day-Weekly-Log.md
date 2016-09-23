@@ -1,3 +1,6 @@
+### September 16th, 2016
+Met and discussed rough designs and some of the features of the app. We also tested out the API some and continued our discussion on the platform that we will use for the app. I think we have pretty much settled on using Xamarin studio, which will allow us to share code between iOS and Android versions of the app.
+
 ### September 9th, 2016
 Met and determined the steps we needed to take to progress to the next milestone. We decided on our personas, I am assigned to build the persona for the individual who is in the grocery store and is quickly looking for recipes for ingredients they like. We also discussed potential name changes for the app; some variation on 'whisk' seemed to be popular. We also now have access to a University edition of a recipes/food API, so now we have most of our technology questions answered.
 
