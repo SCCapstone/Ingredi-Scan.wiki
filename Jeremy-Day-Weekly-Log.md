@@ -1,3 +1,6 @@
+### September 23rd, 2016
+Discussed our rough draft designs and pivoted to a generally simpler idea to facilitate quicker developing. Began wire-framing our app using Justinmind, and collaborated on the beginning of the design process. As Justinmind allows collaborative team projects, we will continue working on this throughout the course of the week.
+
 ### September 16th, 2016
 Met and discussed rough designs and some of the features of the app. We also tested out the API some and continued our discussion on the platform that we will use for the app. I think we have pretty much settled on using Xamarin studio, which will allow us to share code between iOS and Android versions of the app.
 
