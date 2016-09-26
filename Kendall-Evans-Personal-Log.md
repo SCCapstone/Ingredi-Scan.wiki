@@ -1,3 +1,7 @@
+#September 23, 2016
+
+Simplified our rough designs and the app itself.  Decided to focus on the main functionality of the app before adding more features.  Decided on JustInMind to be our editing software for the prototype of the app.
+
 #September 16, 2016
 
 Discussed more in depth on which platform we would use to build our app.  
