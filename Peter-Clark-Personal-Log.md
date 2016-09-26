@@ -1,3 +1,6 @@
+Sept 25, 2016 - Created a rough design for the application layout. Currently working on the actual design now through the application "Justinmind."
+
+
 Sept 19, 2016 - Gained access to Spoonacular, which is a food recipe API. Sketched up rough draft of the layout of the app.
 
 Sept 14, 2016 - Wrote Project Description. Looked into BigOven API, but decided to go with Spoonacular instead.
