@@ -4,7 +4,7 @@ Details for each screen or set of screens can be found directly below the images
 
 Please keep in mind that this is very early in the detailed design stage, so all things are subject to change. More screens may be added, as well as many functionalities may be added or modified throughout all of the screens. As development continues, we will be able to work through the components of the app to optimize and streamline their functionality.
 
-We have chosen, but not yet implemented, a general color scheme. We wanted our app to be colorblind friendly, so we decided on a cool color scheme since these colors are less likely to be affected by the various types of colorblindness. In the case that a cool color scheme doesn't work, after some research on colorblind friendly schemes, it may be best to go with a scheme that uses a triad color scheme or complementary color scheme so as to have the most differentiation between important colors in the app. 
+We have chosen, but not yet implemented, a general color scheme. We wanted our app to be colorblind friendly, so we decided on a cool color scheme since these colors are less likely to be affected by the various types of colorblindness. In the case that a cool color scheme doesn't work, after some research on colorblind friendly schemes, it may be best to go with a triad color scheme or complementary color scheme so as to have the most differentiation between important colors in the app. 
 
 
 ***
