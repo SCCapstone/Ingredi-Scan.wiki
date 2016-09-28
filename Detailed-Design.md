@@ -16,7 +16,7 @@ We have chosen, but not yet implemented, a general color scheme. We wanted our a
 
 ![Main Screen_scanner button](http://i.imgur.com/Xb1Cmyi.png)
 
-These first three images are representations of our main/home screen. The first just shows the screen with the menu button in the top left, and a placeholder for the logo in the top center. The second shows the main screen when the menu button has been tapped, the menu bar slides in from the left and the rest of the screen is "deactivated". Each of the menu bar selections will link to the corresponding screen (shown below). The third image has a button that will link to the barcode scanner, this will be implemented within the main screen as well. 
+These first three images are representations of our main/home screen. The first just shows the screen with the menu button in the top left, and a placeholder for the logo in the top center. The second shows the main screen when the menu button has been tapped, the menu bar slides in from the left and the rest of the screen is "deactivated". Each of the menu bar selections will link to the corresponding screen (shown below). The third image has a button that will link to the barcode scanner, this will be implemented within the main screen, where most likely the first and third images will be eventually combined.
 
 
 
