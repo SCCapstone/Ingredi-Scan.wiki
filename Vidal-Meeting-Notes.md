@@ -1,3 +1,19 @@
+### Sep. 29
+
+Rough designs look awesome. Detailed designs good.
+
+Will use xamarin.
+
+Will need a database of UPCcodes+item names.
+
+Have a library to do scanning.
+
+Will keep data local. Will use spoontacular API.
+
+For next meeting:
+
+- Everyone build a Xamarin app: do tutorial.
+
 ### Sep. 15
 
 Logan, Connor, Kendall, Jeremy, Jacob.
