@@ -1,3 +1,7 @@
+#September 30, 2016
+
+Worked on our prototype and app requirements contracts. Talked about switching prototype designer from JustInMind to FluidUI.
+
 #September 23, 2016
 
 Simplified our rough designs and the app itself.  Decided to focus on the main functionality of the app before adding more features.  Decided on JustInMind to be our editing software for the prototype of the app.
