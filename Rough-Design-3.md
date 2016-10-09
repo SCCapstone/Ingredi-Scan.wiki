@@ -1,1 +1,0 @@
-![scan 18](https://cloud.githubusercontent.com/assets/10067475/18733577/21ffba5e-803a-11e6-9fa2-fdbe343395c1.jpeg)
