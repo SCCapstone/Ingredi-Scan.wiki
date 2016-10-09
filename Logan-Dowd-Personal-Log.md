@@ -1,3 +1,6 @@
+# October 6, 2016
+Did not meet due to inclement weather. Personally worked on requirements milestone.
+
 # September 30, 2016
 Personally was not able to meet with group due to scheduling conflict, so I worked on finding colorblind friendly color schemes and testing various design ideas.
 
