@@ -1,3 +1,6 @@
+# September 30, 2016
+Personally was not able to meet with group due to scheduling conflict, so I worked on finding colorblind friendly color schemes and testing various design ideas.
+
 # September 23, 2016
 Today we reviewed our rough designs and decided on a general style or "flow" to use in creating our detailed design. We decided on definite functions of our app, possible colorblind friendly color schemes, components of the main screen, and other details. We each downloaded Justinmind to begin our detailed design and figured out how to share our prototypes with each other.
 
