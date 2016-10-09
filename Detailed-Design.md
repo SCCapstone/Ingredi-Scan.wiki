@@ -50,3 +50,22 @@ This image shows the Recipes screen, where a user can search for recipes by scan
 
 This image shows the Settings screen, where a user can set their personal settings that will be implemented throughout the app, though mainly in the recipe search. 
 
+
+***
+# Rough Designs -- September 21, 2016
+
+![RD1_1](http://i.imgur.com/3PL6Wgo.png)
+![RD1_2](http://i.imgur.com/VucHVdy.png)
+![RD1_3](http://i.imgur.com/Dgbik0A.png)
+
+
+***
+
+![RD2_1](http://i.imgur.com/ZF7hA49.jpg)
+![RD2_2](http://i.imgur.com/9ZbUKGc.jpg)
+![RD2_3](http://i.imgur.com/vp6xYtu.jpg)
+
+
+***
+
+![RD3](http://i.imgur.com/kLOde1t.jpg)
