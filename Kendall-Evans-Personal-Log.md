@@ -1,3 +1,8 @@
+#October 7, 2016
+
+No meeting due to campus being closed.
+Continued to work with Xamarin to get a better understanding of the editor.
+
 #September 30, 2016
 
 Worked on our prototype and app requirements contracts. Talked about switching prototype designer from JustInMind to FluidUI.
