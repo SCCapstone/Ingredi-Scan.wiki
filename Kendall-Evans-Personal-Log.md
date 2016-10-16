@@ -1,3 +1,9 @@
+#October 14, 2016
+
+Continued working in Xamarin to better learn C# to prepare for when  
+actual coding begins.  
+
+
 #October 7, 2016
 
 No meeting due to campus being closed.
