@@ -1,3 +1,14 @@
+### Oct. 18 (Fall Break. Team could not drop by.)
+
+Prototype requirements look good.
+
+May Requirements need work. See [#6](../issue/6) [#7](../issue/7)
+
+For next meeting:
+
+- source control milestone
+- 
+
 ### Sep. 29
 
 Rough designs look awesome. Detailed designs good.
