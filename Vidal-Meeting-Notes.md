@@ -2,7 +2,7 @@
 
 Prototype requirements look good.
 
-May Requirements need work. See [#6](../issue/6) [#7](../issue/7)
+May Requirements need work. See [#6](../issues/6) [#7](../issues/7)
 
 For next meeting:
 
