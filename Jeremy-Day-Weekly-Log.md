@@ -1,3 +1,9 @@
+### October 7th, 2016
+No meeting due to the hurricane. In lieu of meeting, we all worked on learning Xamarin studio and becoming more familiar with the core features of C#.
+
+### September 30th, 2016
+Discussed switching prototyping software to facilitate future changes to the prototype. Wrote out our app requirements and continued to discuss technology required to accomplish what we are trying to do with our app.
+
 ### September 23rd, 2016
 Discussed our rough draft designs and pivoted to a generally simpler idea to facilitate quicker developing. Began wire-framing our app using Justinmind, and collaborated on the beginning of the design process. As Justinmind allows collaborative team projects, we will continue working on this throughout the course of the week.
 
