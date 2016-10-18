@@ -2,12 +2,12 @@
 
 Prototype requirements look good.
 
-May Requirements need work. See [#6](../issues/6) [#7](../issues/7)
+May Requirements need work. See [#6](../issues/6) [#7](../issues/7).
 
 For next meeting:
 
-- source control milestone
-- 
+- source control milestone: everyone must commit, push, build.
+- architecture milestone
 
 ### Sep. 29
 
