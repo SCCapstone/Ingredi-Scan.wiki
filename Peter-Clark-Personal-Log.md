@@ -1,3 +1,9 @@
+Oct 16, 2016 - Created a menu that pulls out a sidebar from the side of the screen using the hamburger sign. This turned out to be extremely difficult, and am still working on it to develop buttons and text within each subscreen.
+
+Oct 9, 2016 - Created "Hello world" Xarmarin studios. Tweaked some of the settings to offer input through a text field and a button to interact with the text.
+
+Oct 2, 2016 - Met with team to go over requirements.
+
 Sept 25, 2016 - Created a rough design for the application layout. Currently working on the actual design now through the application "Justinmind."
 
 
