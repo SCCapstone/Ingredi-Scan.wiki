@@ -1,3 +1,6 @@
+### October 18th, 2016
+Worked on the UML diagram for the architecture milestone and made a plan to complete future milestones and divide up the work for different milestones.
+
 ### October 7th, 2016
 No meeting due to the hurricane. In lieu of meeting, we all worked on learning Xamarin studio and becoming more familiar with the core features of C#.
 
