@@ -1,3 +1,15 @@
+### October 14th
+Met to discuss milestone 8. Worked together on the milestone.
+Downloaded Xamarin Studios.
+
+### October 7th
+
+Nothing
+
+### September 30th
+
+Nothing
+
 ### September 23rd
 
 Met to discuss detailed design. Decided on Justinmind for the wireframe.
