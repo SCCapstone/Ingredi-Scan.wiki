@@ -27,5 +27,5 @@ Here, the camera would be shown on the screen and the four guides that are in ea
 9.  Advertising based on user's usage saved in profile from R8.
 
 
-Shown below is the menu activated, with the background dimmed, listing the various screens/components for navigation
+Shown below is the menu activated, with the background dimmed, listing the various screens/components for navigation <br>
 ![Main](http://i.imgur.com/tBjycuk.png)
