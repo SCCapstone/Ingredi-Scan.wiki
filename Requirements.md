@@ -6,7 +6,7 @@ Initial submission for requirements, updates will be made accordingly. Screens f
 
 2.  User can scan UPCs to expedite R1. <br>
 ![2.1](http://i.imgur.com/YB6Med1.png) <br>
-This screen shows a button that would be on the home page that would access barcode scanner
+This screen shows a button that would be on the home page that would access barcode scanner <br>
 ![2.2](http://i.imgur.com/chJeI5b.png) <br>
 Here, the camera would be shown on the screen and the four guides that are in each of the four corners would be aligned with the barcode to scan the item 
 
