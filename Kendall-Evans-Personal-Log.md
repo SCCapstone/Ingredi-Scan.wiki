@@ -1,3 +1,9 @@
+#October 21, 2016
+
+Completed UML diagram for Architecture milestone.  
+Continued becoming more familiar with Xamarin.
+
+
 #October 14, 2016
 
 Continued working in Xamarin to better learn C# to prepare for when  
