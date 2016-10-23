@@ -1,3 +1,6 @@
+### October 21st, 2016
+Did not meet due to an earlier meeting in the week. We discussed over Slack the next milestone, and are continuing to discuss the first code changes we should all make in the codebase.
+
 ### October 18th, 2016
 Worked on the UML diagram for the architecture milestone and made a plan to complete future milestones and divide up the work for different milestones.
 
