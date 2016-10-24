@@ -10,11 +10,11 @@ We have chosen, but not yet implemented, a general color scheme. We wanted our a
 ***
 
 
-![Main Screen](http://i.imgur.com/xKQuPJE.png)
+![Main Screen](http://i.imgur.com/B2Sgsgn.png)
 
-![Main Screen_menu shown](http://i.imgur.com/xl0YUIO.png)
+![Main Screen_menu shown](http://i.imgur.com/tBjycuk.png)
 
-![Main Screen_scanner button](http://i.imgur.com/Xb1Cmyi.png)
+![Main Screen_scanner button](http://i.imgur.com/YB6Med1.png)
 
 These first three images are representations of our main/home screen. The first just shows the screen with the menu button in the top left, and a placeholder for the logo in the top center. The second shows the main screen when the menu button has been tapped, the menu bar slides in from the left and the rest of the screen is "deactivated". Each of the menu bar selections will link to the corresponding screen (shown below). The third image has a button that will link to the barcode scanner, this will be implemented within the main screen, where most likely the first and third images will be eventually combined.
 
@@ -22,7 +22,7 @@ These first three images are representations of our main/home screen. The first 
 
 ***
 
-![Barcode Scanner](http://i.imgur.com/IwYCRD4.png)
+![Barcode Scanner](http://i.imgur.com/chJeI5b.png)
 
 This image shows a rough design of our barcode scanner screen, where the user's phone camera will be used to scan the barcode of an item.
 
@@ -30,7 +30,7 @@ This image shows a rough design of our barcode scanner screen, where the user's 
 
 ***
 
-![Shopping List](http://i.imgur.com/6klqesx.png)
+![Shopping List](http://i.imgur.com/hzQFQZG.png)
 
 This image is the Shopping List screen, which is accessed via the menu bar. Here, the user will be able to keep up a shopping list by scanning items or entering them manually. On this screen there are navigation buttons to go back to the barcode scanner or to checkout (finish shopping). 
 
@@ -38,7 +38,7 @@ This image is the Shopping List screen, which is accessed via the menu bar. Here
 
 ***
 
-![Recipes](http://i.imgur.com/6FlWOlZ.png)
+![Recipes](http://i.imgur.com/AJVY1dd.png)
 
 This image shows the Recipes screen, where a user can search for recipes by scanning an item they would like to find recipes for or by manually entering an item. The user will be able to filter the results with various choices. This screen also implements the users preferred settings for recipes (see below).
 
@@ -46,7 +46,7 @@ This image shows the Recipes screen, where a user can search for recipes by scan
 
 ***
 
-![Settings](http://i.imgur.com/zVzcwzf.png)
+![Settings](http://i.imgur.com/UAsySZb.png)
 
 This image shows the Settings screen, where a user can set their personal settings that will be implemented throughout the app, though mainly in the recipe search. 
 
