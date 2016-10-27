@@ -1,3 +1,16 @@
+### Oct 27, 2016
+
+Prototype requirements (Dec): specify what user will do.
+
+Requirements:  I think we will need to add firebase storage of user+recipes data.
+
+Architecture looks good. Add an example of spoontacular data (a recipe that it returns).
+
+For next meeting:
+
+- source control milestone
+- demo
+
 ### Oct. 18 (Fall Break. Team could not drop by.)
 
 Prototype requirements look good.
