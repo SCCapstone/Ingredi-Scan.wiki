@@ -1,4 +1,4 @@
-# October 13, 2016
+# October 28, 2016
 Initial submission for requirements, updates will be made accordingly. Screens from the design page are displayed below their associated requirement.  
 
 1.  User can search API for recipes/ingredients. User will be able to search for recipes, where they can save them for later and add items from the recipe to their shopping list.<br>
