@@ -1,3 +1,6 @@
+### October 28th, 2016
+Discussed the git milestone and assigned some basic work to fill out for the upcoming git milestone. Revised our requirements based on the feedback given by Dr. Vidal in our meeting last Thursday.
+
 ### October 21st, 2016
 Did not meet due to an earlier meeting in the week. We discussed over Slack the next milestone, and are continuing to discuss the first code changes we should all make in the codebase.
 
