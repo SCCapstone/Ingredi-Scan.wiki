@@ -1,3 +1,10 @@
+#October 28, 2016
+
+Unable to attend team meeting for personal reasons.  
+Reinstalled Xamarin on new laptop and finished setting up to
+begin work using new computer.
+
+
 #October 21, 2016
 
 Completed UML diagram for Architecture milestone.  
