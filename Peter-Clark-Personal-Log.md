@@ -1,3 +1,7 @@
+Oct 30, 2016 - Laid down all the barebones to each of the classes we have in our Architecture. Setup the Barcode Scanner and fixed some bugs with Kendall. Tried implementing some Xamarin.Forms items, but it's proving to be a little more difficult than I thought.
+
+Oct 23, 2016 - Researched a lot about the Xamarin.Forms and how we can implement them into our project. This will take the place of (hopefully) any XML we have to write. This way we can make instances of these Pages and call them as needed.
+
 Oct 16, 2016 - Created a menu that pulls out a sidebar from the side of the screen using the hamburger sign. This turned out to be extremely difficult, and am still working on it to develop buttons and text within each subscreen.
 
 Oct 9, 2016 - Created "Hello world" Xarmarin studios. Tweaked some of the settings to offer input through a text field and a button to interact with the text.
