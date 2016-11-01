@@ -1,3 +1,6 @@
+# October 28, 2016
+Met to fix issues in requirements milestone, updated each wiki page accordingly. Went over source control milestone and made sure everyone knew how to pull and commit code. Reviewed functionalities in more detail, began creating plans for implementing these.
+
 # October 18, 2016
 Met to work on initial submission for architecture milestone. Went over UML and discussed various functionalities of the program while sorting them roughly into groups and/or classes. Fixed some of the issues of requirements milestone, as noted in Issues section. Briefly went over plans for initial submission of source control milestone.
 
