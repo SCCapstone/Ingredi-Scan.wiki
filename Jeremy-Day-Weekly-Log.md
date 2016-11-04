@@ -1,4 +1,7 @@
-### October 28th, 2016
+### November 4th, 2016
+Tested out scanning (it works), and discussed future changes to code to continue to implement features. Going to continue working on app throughout the week, and will attempt to deploy the app on my android tablet.
+
+### October 29th, 2016
 Discussed the git milestone and assigned some basic work to fill out for the upcoming git milestone. Revised our requirements based on the feedback given by Dr. Vidal in our meeting last Thursday.
 
 ### October 21st, 2016
