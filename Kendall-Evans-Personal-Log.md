@@ -1,6 +1,6 @@
 #November 4, 2016
 
-Made first commit on Nov. 1.  Updated the BarcodeScanner.cs class to accept long instead of int32 to fix and out of bounds exception.  
+Made first commit on Nov. 1.  Updated the BarcodeScanner.cs class to accept long instead of int32 to fix an out of bounds exception.  
 At meeting, deployed latest build on my personal Android device and scanned random items.  
 For next week, continue testing on device and learn more about the individual APIs.
 
