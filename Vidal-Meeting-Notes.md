@@ -1,3 +1,13 @@
+### Nov 10, 2016
+
+Source control looks good.
+
+Logan did not attend (email).
+
+Demo: Can scan a UPC code on phone.
+
+Good progress.
+
 ### Oct 27, 2016
 
 Prototype requirements (Dec): specify what user will do.
