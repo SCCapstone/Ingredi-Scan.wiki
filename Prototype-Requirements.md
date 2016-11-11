@@ -4,7 +4,7 @@
 
 3.  Food data saved in JSON format locally. User can retrieve saved recipes for later use. 
 
-4.  Scanning will be handled by ZebraXing library, which will also handle UPC codes. This allows the user to quickly scan the barcodes of items without having to leave the app.
+4.  Scanning will be handled by ZebraXing library, which will then query the Spoonacular API that then will handle UPC codes. This allows the user to quickly scan the barcodes of items without having to leave the app.
 
 5.  Everyone on team can compile and edit code locally and deploy to over one android device on the team. 
 
