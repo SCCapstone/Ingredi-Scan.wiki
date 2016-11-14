@@ -1,3 +1,6 @@
+### November 11th, 2016
+Discussed the prototype requirements and determined what we have to add by the December deadline. We split up the work into a few overarching tasks that we will each work on throughout the next couple of weeks.
+
 ### November 4th, 2016
 Tested out scanning (it works), and discussed future changes to code to continue to implement features. Going to continue working on app throughout the week, and will attempt to deploy the app on my android tablet.
 
