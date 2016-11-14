@@ -1,3 +1,9 @@
+# November 11, 2016
+Went over prototype requirements in detail and made a plan to have prototype ready by deadline. Identified the final things that need to be done and split up the work between members. 
+
+# November 4, 2016
+Tested barcode scanner, discussed implementation of other functionalities. Implemented APIs for testing. Went over a plan for writing the rest of code and having prototype ready.
+
 # October 28, 2016
 Met to fix issues in requirements milestone, updated each wiki page accordingly. Went over source control milestone and made sure everyone knew how to pull and commit code. Reviewed functionalities in more detail, began creating plans for implementing these.
 
