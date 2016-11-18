@@ -1,3 +1,7 @@
+Nov 18, 2016 - Implemented Spoonacular classes that are used to hold/store information and then display them to screen (Recipe Page). Implemented Settings.
+
+Nov 11, 2016 - Created Pages classes for the app. Finished Navigation throughout the pages.
+
 Nov 4, 2016 - Created REST classes that will query our APIs (Spoonacular and UPCItemDB). Implemented these APIs to test functionality. Updated UI to display tests.
 
 Oct 30, 2016 - Laid down all the barebones to each of the classes we have in our Architecture. Setup the Barcode Scanner and fixed some bugs with Kendall. Tried implementing some Xamarin.Forms items, but it's proving to be a little more difficult than I thought.
