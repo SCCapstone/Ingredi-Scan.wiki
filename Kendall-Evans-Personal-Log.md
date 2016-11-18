@@ -1,3 +1,8 @@
+#November 18, 2016
+
+Continued testing.  
+Over the break will be available for testing (only android) and will continue learning about Firebase and alternatives.
+
 #November 11, 2016
 
 Continued testing.  
