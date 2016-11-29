@@ -1,3 +1,5 @@
+Nov 25, 2016 - Implemented Shopping Cart page. Fixed a navigation bug wherein you would reset the current page if you tapped it. Implemented save functions for the shopping cart and settings.
+
 Nov 18, 2016 - Implemented Spoonacular classes that are used to hold/store information and then display them to screen (Recipe Page). Implemented Settings.
 
 Nov 11, 2016 - Created Pages classes for the app. Finished Navigation throughout the pages.
