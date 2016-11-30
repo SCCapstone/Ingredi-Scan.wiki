@@ -1,3 +1,9 @@
+#November 25, 2016
+
+Continued testing.  
+Solved issues with personal device.
+
+
 #November 18, 2016
 
 Continued testing.  
