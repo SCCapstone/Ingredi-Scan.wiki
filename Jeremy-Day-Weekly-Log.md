@@ -1,3 +1,9 @@
+### November 25th, 2016
+No meeting due to Thanksgiving break. I did research on Firebase and did some rough coding to test out a potential implementation. Made test OAuth credentials and registered the app with Google Developer and Firebase.
+
+### November 18th, 2016
+Met and discussed what needs to be done for the prototype demo at the end of the semester. My task is Firebase integration. Worked through several bugs and discussed ways to improve performance and avoid certain slowdowns.
+
 ### November 11th, 2016
 Discussed the prototype requirements and determined what we have to add by the December deadline. We split up the work into a few overarching tasks that we will each work on throughout the next couple of weeks.
 
