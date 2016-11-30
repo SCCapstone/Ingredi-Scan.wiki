@@ -1,3 +1,22 @@
+### November 25th
+No meeting due to Thanksgiving break
+
+### November 18th
+unable to attend meeting due to car problems
+
+### November 11th
+met to discuss prototype requirements and assign work
+
+### November 4th
+could not attend meeting
+
+### October 28th
+met to discuss git milestone and went over how to pull and commit
+
+
+### October 21st
+Setup Xamarin studios on personal computer
+
 ### October 14th
 Met to discuss milestone 8. Worked together on the milestone.
 Downloaded Xamarin Studios.
