@@ -1,3 +1,7 @@
+### Dec 1, 2016
+
+Demo: All prototype requirements done.
+
 ### Nov 10, 2016
 
 Source control looks good.
