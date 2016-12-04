@@ -1,3 +1,6 @@
+### December 2nd, 2016
+Fixed some minor bugs and made significant progress on getting the app deployed as a .apk. Prepared some slides for the demonstration on Tuesday and went over what to do for the demo.
+
 ### November 25th, 2016
 No meeting due to Thanksgiving break. I did research on Firebase and did some rough coding to test out a potential implementation. Made test OAuth credentials and registered the app with Google Developer and Firebase.
 
