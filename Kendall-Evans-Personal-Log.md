@@ -1,3 +1,8 @@
+#December 2, 2016
+
+Continued testing.  
+Not much, other projects/preparing for exams.
+
 #November 25, 2016
 
 Continued testing.  
