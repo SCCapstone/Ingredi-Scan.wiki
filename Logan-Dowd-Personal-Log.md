@@ -1,3 +1,12 @@
+# December 2, 2016
+Discussed any remaining problems to be taken care of before demo, continued testing deployment to Android device. I made the presentation slides while the other members worked on testing, debugging and finalizing tasks to be done before demo. 
+
+# November 25, 2016
+Thanksgiving break; everyone worked remotely. Personally worked on the logo and debugging some issues I have had with deploying my app to the emulator in Xamarin.
+
+# November 18, 2016
+Discussed what still needs to be done for prototype demo, divided up tasks among members. Worked on testing and deployment.
+
 # November 11, 2016
 Went over prototype requirements in detail and made a plan to have prototype ready by deadline. Identified the final things that need to be done and split up the work between members. 
 
