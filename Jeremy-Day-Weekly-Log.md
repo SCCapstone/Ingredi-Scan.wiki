@@ -1,3 +1,8 @@
+### January 16th, 2017
+First meeting of the new semester, discussed the unit testing milestone. Tentatively settled on using Xamarin.UITest, and potentially Buildkite to automate testing and building. More research needs to be done to determine if these tools will work with Xamarin with integration to GitHub.
+
+---
+
 ### December 2nd, 2016
 Fixed some minor bugs and made significant progress on getting the app deployed as a .apk. Prepared some slides for the demonstration on Tuesday and went over what to do for the demo.
 
