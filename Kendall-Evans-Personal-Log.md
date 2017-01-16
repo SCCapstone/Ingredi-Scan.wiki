@@ -1,6 +1,8 @@
 #Spring Semester
+##January 16, 2017
 
-
+Welcome back meeting.  
+Discussed testing frameworks and laid out plans for the semester to continue improving the app.
 
 
 #Fall Semester
