@@ -39,53 +39,53 @@ Reinstalled Xamarin on new laptop and finished setting up to
 begin work using new computer.
 
 
-#October 21, 2016
+##October 21, 2016
 
 Completed UML diagram for Architecture milestone.  
 Continued becoming more familiar with Xamarin.
 
 
-#October 14, 2016
+##October 14, 2016
 
 Continued working in Xamarin to better learn C# to prepare for when  
 actual coding begins.  
 
 
-#October 7, 2016
+##October 7, 2016
 
 No meeting due to campus being closed.
 Continued to work with Xamarin to get a better understanding of the editor.
 
-#September 30, 2016
+##September 30, 2016
 
 Worked on our prototype and app requirements contracts. Talked about switching prototype designer from JustInMind to FluidUI.
 
-#September 23, 2016
+##September 23, 2016
 
 Simplified our rough designs and the app itself.  Decided to focus on the main functionality of the app before adding more features.  Decided on JustInMind to be our editing software for the prototype of the app.
 
-#September 16, 2016
+##September 16, 2016
 
 Discussed more in depth on which platform we would use to build our app.  
 Considered design ideas on how our app will function and how it will look.  
 I was assigned to create one sketch idea for our app.
 
 
-#September 9, 2016
+##September 9, 2016
 
 Assigned tasks for identifying personas.
 My assigned persona is the broke college student looking to save money on groceries.
 Discussed changing the name of the app.
 
 
-# September 2, 2016
+## September 2, 2016
 
 Installed Xamarin Studio.  
 Began learning more about C#.
 Preparing to create a small, simple app in Xamarin. 
 
 
-# August 26, 2016
+## August 26, 2016
 
 First team meeting.
 
