@@ -1,32 +1,38 @@
-#December 2, 2016
+#Spring Semester
+
+
+
+
+#Fall Semester
+##December 2, 2016
 
 Continued testing.  
 Not much, other projects/preparing for exams.
 
-#November 25, 2016
+##November 25, 2016
 
 Continued testing.  
 Solved issues with personal device.
 
 
-#November 18, 2016
+##November 18, 2016
 
 Continued testing.  
 Over the break will be available for testing (only android) and will continue learning about Firebase and alternatives.
 
-#November 11, 2016
+##November 11, 2016
 
 Continued testing.  
 Starting to learn more about Firebase for future implementation.
 
-#November 4, 2016
+##November 4, 2016
 
 Made first commit on Nov. 1.  Updated the BarcodeScanner.cs class to accept long instead of int32 to fix an out of bounds exception.  
 At meeting, deployed latest build on my personal Android device and scanned random items.  
 For next week, continue testing on device and learn more about the individual APIs.
 
 
-#October 28, 2016
+##October 28, 2016
 
 Unable to attend team meeting for personal reasons.  
 Reinstalled Xamarin on new laptop and finished setting up to
