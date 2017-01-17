@@ -1,4 +1,5 @@
-
+### January 16, 2016
+First meeting of new semester, reviewed status of project thus far and upcoming developments. Discussed the next milestone, unit testing, and various testing suites to use. Plan for each member to do individual research on different clients for testing in order to determine best fit for our app. Went over various capabilities and features to begin implementing over the next months.
 
 *********************************************
 
