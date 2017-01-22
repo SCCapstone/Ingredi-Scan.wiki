@@ -1,3 +1,5 @@
+Jan 22, 2017 - Welcome back meeting Jan 16 to discuss what needs to be done on the app. We will begin updating the Issues page with bugs to work on through this semester. We are also looking into different ways of performing Unit Testing.
+
 
 ***
 
