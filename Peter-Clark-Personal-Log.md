@@ -1,3 +1,7 @@
+
+***
+
+
 Dec 2, 2016 - Implemented FireBase with Jermey Day. Implemented on screen notifications.
 
 Nov 25, 2016 - Implemented Shopping Cart page. Fixed a navigation bug wherein you would reset the current page if you tapped it. Implemented save functions for the shopping cart and settings.
