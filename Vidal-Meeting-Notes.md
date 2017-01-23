@@ -1,3 +1,11 @@
+### Jan 23, 2017
+
+Logan did not attend.
+
+For next meeting
+- start adding beta features to Issues
+- demo
+
 ### Dec 1, 2016
 
 Demo: All prototype requirements done.
