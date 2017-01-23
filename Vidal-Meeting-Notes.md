@@ -4,6 +4,7 @@ Logan did not attend.
 
 For next meeting
 - start adding beta features to Issues
+- show me how you run Xamarin automated tests
 - demo
 
 ### Dec 1, 2016
