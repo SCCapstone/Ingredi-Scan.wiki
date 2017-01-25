@@ -1,4 +1,9 @@
 #Spring Semester
+##January 23, 2017
+Discussed testing frameworks once more.  
+Assigned issues to team members to complete by the next meeting. 
+I was assigned to fix issues involving our Scanner and with persistent data
+
 ##January 16, 2017
 
 Welcome back meeting.  
