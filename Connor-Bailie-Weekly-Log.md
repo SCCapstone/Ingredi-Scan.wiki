@@ -1,3 +1,12 @@
+### January 23rd
+Met to discuss progress on the app, assigned 2 issues to everyone to get started on.
+
+### January 16th
+Figured out meeting times for semester over Slack, did not attend first because I still away for Martin Luther King Jr. Day.
+
+### New Semester
+
+
 ### November 25th
 No meeting due to Thanksgiving break
 
