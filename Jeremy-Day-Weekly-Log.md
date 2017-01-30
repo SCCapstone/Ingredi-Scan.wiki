@@ -1,3 +1,6 @@
+### January 23rd, 2017
+Made and distributed issues for bugs, new features, etc. Further discussed CI tools and unit testing frameworks.
+
 ### January 16th, 2017
 First meeting of the new semester, discussed the unit testing milestone. Tentatively settled on using Xamarin.UITest, and potentially Buildkite to automate testing and building. More research needs to be done to determine if these tools will work with Xamarin with integration to GitHub.
 
