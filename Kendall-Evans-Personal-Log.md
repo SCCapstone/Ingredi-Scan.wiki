@@ -1,4 +1,7 @@
 #Spring Semester
+##January 30, 2017
+Continuing to work on assigned issues while adding/working on more as we find them. 
+
 ##January 23, 2017
 Discussed testing frameworks once more.  
 Assigned issues to team members to complete by the next meeting. 
