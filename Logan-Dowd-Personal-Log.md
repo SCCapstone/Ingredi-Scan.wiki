@@ -1,4 +1,10 @@
-### January 16, 2016
+### January 30, 2017
+Due to difficulties we were not able to meet in person, so we each continued to work individually on our personal tasks as well as we remotely discussed the requirements we still needed to meet for the upcoming unit testing milestone.
+
+### January 23, 2017
+Briefly met to discuss the unit testing milestone and other issues that needed to be resolved over this semester. Assigned various issues to different group members such that each person will have individual tasks to work on. My personal tasks were to implement a custom overall theme (color scheme, font style, etc) for the app, as well as to better design and streamline the shopping cart page. As a group, we also made plans for the unit testing milestone initial deadline.
+
+### January 16, 2017
 First meeting of new semester, reviewed status of project thus far and upcoming developments. Discussed the next milestone, unit testing, and various testing suites we could possibly use for this. Plan for each member to do individual research on different clients for testing in order to determine best fit for our app. Went over various capabilities and features to begin implementing over the next months.
 
 *********************************************
