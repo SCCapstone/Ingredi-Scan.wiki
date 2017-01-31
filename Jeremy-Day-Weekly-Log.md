@@ -1,3 +1,6 @@
+### January 30th, 2017
+Issue board looks good so we will continue to draw issues from this. I added the logout functionality to the app, although it still needs to be tested on a device before the issue can be closed.
+
 ### January 23rd, 2017
 Made and distributed issues for bugs, new features, etc. Further discussed CI tools and unit testing frameworks.
 
