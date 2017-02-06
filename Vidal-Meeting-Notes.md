@@ -1,3 +1,14 @@
+### Feb 6, 2017
+
+Can run behavioral test. Cannot run unit test.
+
+Demo: can scan a UPC code, search for recipes, show matching recipes, add ingredients to shopping list, show list.
+
+For next meeting:
+
+- show me how you run unit test
+- Add Issues to Beta milestone
+
 ### Jan 23, 2017
 
 Logan did not attend.
