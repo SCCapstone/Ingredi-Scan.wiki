@@ -1,3 +1,5 @@
+Feb 6, 2017 - Completed Behavioral Test. Completely finished my two issues. Assigned myself and working on Cart functionality. 
+
 Jan 28, 2017 - Created issues that need to be done for the release of Ingrediscan Monday. I have completed the majority of my two issues assigned to me: Making the steps easier to read and making sure that the distribution is appropriate, and the REST calls being asynchronous. The last one is still somewhat buggy, we will have to test on an actual device.
 
 Jan 22, 2017 - Welcome back meeting Jan 16 to discuss what needs to be done on the app. We will begin updating the Issues page with bugs to work on through this semester. We are also looking into different ways of performing Unit Testing.
