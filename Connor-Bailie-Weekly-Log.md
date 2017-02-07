@@ -1,3 +1,8 @@
+### February 6th
+
+### January 30th
+Meeting was cancelled to due unforeseen issues, so everyone was tasks with simply continuing on their assigned tasks.
+
 ### January 23rd
 Met to discuss progress on the app, assigned 2 issues to everyone to get started on.
 
