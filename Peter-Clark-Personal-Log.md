@@ -1,3 +1,5 @@
+Feb 12, 2017 - Completed the Apple issue. Was an index out of bounds issue. My emulator stopped working, so am currently trying to fix this issue.
+
 Feb 6, 2017 - Completed Behavioral Test. Completely finished my two issues. Assigned myself and working on Cart functionality. 
 
 Jan 28, 2017 - Created issues that need to be done for the release of Ingrediscan Monday. I have completed the majority of my two issues assigned to me: Making the steps easier to read and making sure that the distribution is appropriate, and the REST calls being asynchronous. The last one is still somewhat buggy, we will have to test on an actual device.
