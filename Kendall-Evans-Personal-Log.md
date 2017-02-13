@@ -1,4 +1,6 @@
 #Spring Semester
+##February 6, 2017
+Continued working on assigned issues
 ##January 30, 2017
 Continuing to work on assigned issues while adding/working on more as we find them. 
 
