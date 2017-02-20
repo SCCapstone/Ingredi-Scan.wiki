@@ -1,3 +1,9 @@
+### Feb 20, 2017
+
+Using nunit testrunner. Does not run yet.
+
+Demo looks good. Most of the beta functionality is done. Bugfixes and small things remain.
+
 ### Feb 6, 2017
 
 Can run behavioral test. Cannot run unit test.
