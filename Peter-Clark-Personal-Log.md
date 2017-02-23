@@ -1,3 +1,5 @@
+Feb 23, 2017 - Completed the majority of the Favorite batch delete functionality. Needs to be improved, but took me the entire week to get this far.
+
 Feb 12, 2017 - Completed the Apple issue. Was an index out of bounds issue. My emulator stopped working, so am currently trying to fix this issue.
 
 Feb 6, 2017 - Completed Behavioral Test. Completely finished my two issues. Assigned myself and working on Cart functionality. 
