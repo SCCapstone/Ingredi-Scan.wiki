@@ -1,3 +1,15 @@
+### February 27th, 2017
+No meeting this week. Was finally able to get my android emulator functional again to start working on the remaining issues for the beta release this Friday.
+
+### February 20th, 2017
+No meeting this week. Attempted to get a unit test in, but it is unable to import the main codebase for the project. Not sure why, still need to look into that. Also need to look into automated test runners in the cloud, to run tests on commit etc.
+
+### February 13th, 2017
+No meeting this week. Will attempt to get a functional unit test this week. Most likely going to attempt to add a comparator to ingredients which will ease sorting in the future.
+
+### February 6th, 2017
+Work done on behavioral and unit testing, continuing to split up issues.
+
 ### January 30th, 2017
 Issue board looks good so we will continue to draw issues from this. I added the logout functionality to the app, although it still needs to be tested on a device before the issue can be closed.
 
