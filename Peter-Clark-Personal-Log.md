@@ -1,3 +1,5 @@
+Mar 1, 2017 - Completed Reset functionality for Settings. Completed using settings for searching.
+
 Feb 23, 2017 - Completed the majority of the Favorite batch delete functionality. Needs to be improved, but took me the entire week to get this far.
 
 Feb 12, 2017 - Completed the Apple issue. Was an index out of bounds issue. My emulator stopped working, so am currently trying to fix this issue.
