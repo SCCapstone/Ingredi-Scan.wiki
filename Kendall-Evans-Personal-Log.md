@@ -1,4 +1,13 @@
 #Spring Semester
+##March 1, 2017
+Finally some progress on making sure selected items on Shopping Cart stay selected after navigating to new page.
+Able to save selected items to FireBase but repopulating the cart with these selected items has proved unsuccessful.
+##February 27, 2017
+Final stretch heading to Beta Release
+##February 20,2017
+Assigned issues once again
+##February 13, 2017
+Assigned issues
 ##February 6, 2017
 Continued working on assigned issues
 ##January 30, 2017
