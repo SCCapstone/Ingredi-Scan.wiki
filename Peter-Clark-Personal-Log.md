@@ -1,3 +1,5 @@
+Mar 10, 2017 - Last week completed our Beta release. I helped our team with things like the design/ color scheme of our app and the check boxes staying persistent through changing screens and restarting the app.
+
 Mar 1, 2017 - Completed Reset functionality for Settings. Completed using settings for searching.
 
 Feb 23, 2017 - Completed the majority of the Favorite batch delete functionality. Needs to be improved, but took me the entire week to get this far.
