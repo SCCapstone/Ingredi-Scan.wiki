@@ -1,4 +1,8 @@
 #Spring Semester
+#March 3 -March 10
+Spring Break
+#March 2, 2017
+Shopping cart persistent data successfully implemented. 
 ##March 1, 2017
 Finally some progress on making sure selected items on Shopping Cart stay selected after navigating to new page.
 Able to save selected items to FireBase but repopulating the cart with these selected items has proved unsuccessful.
