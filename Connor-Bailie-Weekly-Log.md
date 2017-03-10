@@ -1,4 +1,17 @@
+### March 3rd
+Spring break, didn't work on the project 
+
+### February 27th
+Spent 20+ Hours troubleshooting errors with visual studio, then finished the issue to let history populate correctly.
+
+### February 20th
+Starting runner my into issue with visual studio, starting to try figure out why.
+
+### February 13th
+Nothing
+
 ### February 6th
+Nothing
 
 ### January 30th
 Meeting was cancelled to due unforeseen issues, so everyone was tasks with simply continuing on their assigned tasks.
