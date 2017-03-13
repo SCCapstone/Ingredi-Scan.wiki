@@ -1,3 +1,9 @@
+### Mar 13, 2017
+
+Demo, same as beta.
+
+There are no major features to implement for RC1, some medium-sized features. Keep working on it. Good job.
+
 ### Feb 20, 2017
 
 Using nunit testrunner. Does not run yet.
