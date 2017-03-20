@@ -105,14 +105,14 @@ Worked on our prototype and app requirements contracts. Talked about switching p
 
 Simplified our rough designs and the app itself.  Decided to focus on the main functionality of the app before adding more features.  Decided on JustInMind to be our editing software for the prototype of the app.
 
-##September 16, 2016
+## September 16, 2016
 
 Discussed more in depth on which platform we would use to build our app.  
 Considered design ideas on how our app will function and how it will look.  
 I was assigned to create one sketch idea for our app.
 
 
-##September 9, 2016
+## September 9, 2016
 
 Assigned tasks for identifying personas.
 My assigned persona is the broke college student looking to save money on groceries.
