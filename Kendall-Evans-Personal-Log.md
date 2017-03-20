@@ -1,20 +1,36 @@
-#Spring Semester
-#March 3 -March 10
-Spring Break
-#March 2, 2017
+#Spring Semester 
+
+#March 3 -March 10 
+
+Spring Break. 
+
+#March 2, 2017 
+
 Shopping cart persistent data successfully implemented. 
-##March 1, 2017
+
+##March 1, 2017 
+
 Finally some progress on making sure selected items on Shopping Cart stay selected after navigating to new page.
-Able to save selected items to FireBase but repopulating the cart with these selected items has proved unsuccessful.
-##February 27, 2017
-Final stretch heading to Beta Release
-##February 20,2017
-Assigned issues once again
-##February 13, 2017
-Assigned issues
-##February 6, 2017
-Continued working on assigned issues
-##January 30, 2017
+Able to save selected items to FireBase but repopulating the cart with these selected items has proved unsuccessful. 
+
+##February 27, 2017 
+
+Final stretch heading to Beta Release. 
+
+##February 20,2017 
+
+Assigned issues once again. 
+
+##February 13, 2017. 
+
+Assigned issues. 
+
+##February 6, 2017. 
+
+Continued working on assigned issues. 
+
+##January 30, 2017. 
+
 Continuing to work on assigned issues while adding/working on more as we find them. 
 
 ##January 23, 2017
