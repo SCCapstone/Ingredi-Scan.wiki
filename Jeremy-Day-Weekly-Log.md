@@ -1,3 +1,12 @@
+### March 20th, 2017
+Continue working on saving login information, running into issues I'm not sure how to solve. Started working on condensing ingredient amounts in the shopping cart.
+
+### March 13th, 2017
+Working on saving login information to local storage to prevent having to re-login every time the app is opened. I'm having some trouble with this though because I cannot access the diagnostic information.
+
+### March 6th, 2017
+Spring Break, no update.
+
 ### February 27th, 2017
 No meeting this week. Was finally able to get my android emulator functional again to start working on the remaining issues for the beta release this Friday.
 
