@@ -1,3 +1,5 @@
+Mar 24, 2017 - Started working on adding custom items to cart. Assigned one last issue to myself which is to increase the search parameters. The rest is left up to the rest of the team to increase their repository commits.
+
 Mar 10, 2017 - Last week completed our Beta release. I helped our team with things like the design/ color scheme of our app and the check boxes staying persistent through changing screens and restarting the app.
 
 Mar 1, 2017 - Completed Reset functionality for Settings. Completed using settings for searching.
