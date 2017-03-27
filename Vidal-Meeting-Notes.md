@@ -1,3 +1,9 @@
+### Mar 27, 2017
+
+Demo: shows shopping list with aggregated ingredients. 
+
+Jacob and Logan did not attend.
+
 ### Mar 13, 2017
 
 Demo, same as beta.
@@ -6,7 +12,7 @@ There are no major features to implement for RC1, some medium-sized features. Ke
 
 ### Feb 20, 2017
 
-Using nunit testrunner. Does not run yet.
+Using nunit test runner. Does not run yet.
 
 Demo looks good. Most of the beta functionality is done. Bugfixes and small things remain.
 
