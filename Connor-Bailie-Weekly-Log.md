@@ -1,4 +1,12 @@
-### March 3rd
+### March 27th
+
+### March 20th
+Had to reinstall xamarin and visual studio after they stopped working
+
+### March 13th
+Spent week ill, No progress
+
+### March 6th
 Spring break, didn't work on the project 
 
 ### February 27th
