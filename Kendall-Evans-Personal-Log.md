@@ -1,107 +1,115 @@
-#Spring Semester 
+# Spring Semester 
 
-#March 3 -March 10 
+## March 28, 2017
+
+Testing. Fixing issues involving the Settings Page.
+
+## March 20, 2017
+
+Working on issues for RC1. 
+
+## March 3 -March 10 
 
 Spring Break. 
 
-#March 2, 2017 
+## March 2, 2017 
 
 Shopping cart persistent data successfully implemented. 
 
-##March 1, 2017 
+## March 1, 2017 
 
 Finally some progress on making sure selected items on Shopping Cart stay selected after navigating to new page.
 Able to save selected items to FireBase but repopulating the cart with these selected items has proved unsuccessful. 
 
-##February 27, 2017 
+## February 27, 2017 
 
 Final stretch heading to Beta Release. 
 
-##February 20,2017 
+## February 20,2017 
 
 Assigned issues once again. 
 
-##February 13, 2017. 
+## February 13, 2017. 
 
 Assigned issues. 
 
-##February 6, 2017. 
+## February 6, 2017. 
 
 Continued working on assigned issues. 
 
-##January 30, 2017. 
+## January 30, 2017. 
 
 Continuing to work on assigned issues while adding/working on more as we find them. 
 
-##January 23, 2017
+## January 23, 2017
 Discussed testing frameworks once more.  
 Assigned issues to team members to complete by the next meeting. 
 I was assigned to fix issues involving our Scanner and with persistent data
 
-##January 16, 2017
+## January 16, 2017
 
 Welcome back meeting.  
 Discussed testing frameworks and laid out plans for the semester to continue improving the app.
 
 
-#Fall Semester
-##December 2, 2016
+# Fall Semester
+## December 2, 2016
 
 Continued testing.  
 Not much, other projects/preparing for exams.
 
-##November 25, 2016
+## November 25, 2016
 
 Continued testing.  
 Solved issues with personal device.
 
 
-##November 18, 2016
+## November 18, 2016
 
 Continued testing.  
 Over the break will be available for testing (only android) and will continue learning about Firebase and alternatives.
 
-##November 11, 2016
+## November 11, 2016
 
 Continued testing.  
 Starting to learn more about Firebase for future implementation.
 
-##November 4, 2016
+## November 4, 2016
 
 Made first commit on Nov. 1.  Updated the BarcodeScanner.cs class to accept long instead of int32 to fix an out of bounds exception.  
 At meeting, deployed latest build on my personal Android device and scanned random items.  
 For next week, continue testing on device and learn more about the individual APIs.
 
 
-##October 28, 2016
+## October 28, 2016
 
 Unable to attend team meeting for personal reasons.  
 Reinstalled Xamarin on new laptop and finished setting up to
 begin work using new computer.
 
 
-##October 21, 2016
+## October 21, 2016
 
 Completed UML diagram for Architecture milestone.  
 Continued becoming more familiar with Xamarin.
 
 
-##October 14, 2016
+## October 14, 2016
 
 Continued working in Xamarin to better learn C# to prepare for when  
 actual coding begins.  
 
 
-##October 7, 2016
+## October 7, 2016
 
 No meeting due to campus being closed.
 Continued to work with Xamarin to get a better understanding of the editor.
 
-##September 30, 2016
+## September 30, 2016
 
 Worked on our prototype and app requirements contracts. Talked about switching prototype designer from JustInMind to FluidUI.
 
-##September 23, 2016
+## September 23, 2016
 
 Simplified our rough designs and the app itself.  Decided to focus on the main functionality of the app before adding more features.  Decided on JustInMind to be our editing software for the prototype of the app.
 
