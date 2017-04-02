@@ -1,5 +1,10 @@
 # Spring Semester 
 
+## April 2, 2017
+
+Still having issues with Visual Studio. Added instructions/clarification to the Settings Page to indicate what
+happens when a user selects an item.  
+
 ## March 28, 2017
 
 Testing. Fixing issues involving the Settings Page.
