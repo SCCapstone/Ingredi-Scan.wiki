@@ -1,3 +1,9 @@
+### April 3rd, 2017
+RC this Friday. Am going to try to hammer down persistent login information and my other issues.
+
+### March 27th, 2017
+Ingredients now condense in the shopping cart, although mismatching units cause some issues.
+
 ### March 20th, 2017
 Continue working on saving login information, running into issues I'm not sure how to solve. Started working on condensing ingredient amounts in the shopping cart.
 
