@@ -1,3 +1,33 @@
+### April 7, 2017
+New logo implemented, cart page redesign committed, about us page completed
+
+### April 3, 2017
+Finishing new logo, wrap up of cart page redesign, developing ideas for cart page delete/add buttons
+
+### March 28, 2017
+Continued work on RC1 issues
+
+### March 20, 2017
+Working on issues to be resolved for RC1, new logo design in progress
+
+### March 3-10
+Spring Break
+
+### March 1, 2017
+Brainstorm ideas for new logo, continued cart page redesign
+
+### February 27, 2017
+Implementing check boxes for cart page, other issues for Beta release
+
+### February 20, 2017
+Working on issues for Beta release
+
+### February 13, 2017
+Progress implementing style of cart page headers
+
+### February 6, 2017
+Continued work on design of cart page
+
 ### January 30, 2017
 Due to difficulties we were not able to meet in person, so we each continued to work individually on our personal tasks as well as we remotely discussed the requirements we still needed to meet for the upcoming unit testing milestone.
 
