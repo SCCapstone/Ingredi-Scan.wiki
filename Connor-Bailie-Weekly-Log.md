@@ -1,5 +1,8 @@
-### March 27th
+### April 3rd
+Worked on Searching for settings, made some progress
 
+### March 27th
+Worked on fixing emulator issues, finished and working now
 ### March 20th
 Had to reinstall xamarin and visual studio after they stopped working
 
