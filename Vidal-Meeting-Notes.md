@@ -1,3 +1,9 @@
+### Apr 10, 2017
+
+Only open RC1 feature seems to be [#51](../issues/51) It is supposed to be already implemented.
+
+Updated [#43](../issues/43) 
+
 ### Mar 27, 2017
 
 Demo: shows shopping list with aggregated ingredients. 
