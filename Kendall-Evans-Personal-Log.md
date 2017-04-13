@@ -1,5 +1,10 @@
 # Spring Semester 
 
+## April 10, 2017
+
+Issues with VS finally solved, had to uninstall and upgrade to VS2017.  
+Working on bug fixes for 1.0/End of Semester. 
+
 ## April 2, 2017
 
 Still having issues with Visual Studio. Added instructions/clarification to the Settings Page to indicate what
