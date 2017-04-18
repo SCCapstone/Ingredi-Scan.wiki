@@ -1,3 +1,10 @@
+### April 17, 2017
+Meeting to discuss final plans for resolving issues, personal work on solution to cart add/ button
+Started making slides and divvying up roles for final presentation and demo (Friday 4/21), discussed plans for video/website completion by Monday 4/24
+
+### April 14, 2017
+Each of us working on finding bugs in Karte for Quality Assurance milestone, continued work on issues in app in preparation for presentation
+
 ### April 7, 2017
 New logo implemented, cart page redesign committed, about us page completed
 
