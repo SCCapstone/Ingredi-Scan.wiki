@@ -1,3 +1,9 @@
+### April 17th, 2017
+With the 1.0 release coming up this Friday, the main goal for the upcoming week will be to finish up any remaining issues and to create the presentation. I found several bugs in in Karte, and reported them to the Karte team via GitHub issues.
+
+### April 10th, 2017
+Rc was released and went moderately well. I was able to complete all my issues, with the most critical being persistent login information. This issue was fixed by modifying the Auth0 client library that we were using and by pulling in a different library for saving settings on the device.
+
 ### April 3rd, 2017
 RC this Friday. Am going to try to hammer down persistent login information and my other issues.
 
