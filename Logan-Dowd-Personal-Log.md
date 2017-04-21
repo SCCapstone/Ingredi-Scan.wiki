@@ -1,3 +1,7 @@
+### April 21, 2017
+Group presentation is today, Google slides being finalized and preparations/practice for presentation being done. 
+Add To Cart button finally working, last minute debugging and testing being done before demo during presentation.
+
 ### April 17, 2017
 Meeting to discuss final plans for resolving issues, personal work on solution to cart add/ button
 Started making slides and divvying up roles for final presentation and demo (Friday 4/21), discussed plans for video/website completion by Monday 4/24
