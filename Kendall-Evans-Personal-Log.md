@@ -3,6 +3,7 @@
 ## April 23, 2017
 
 Delete is finally finished. Solved Null reference/KeyNotFound exceptions by loading data to the project rather than loading from firebase. Solved 401 Authorization error as well. 
+Created the demo video for the app and uploaded to youtube. 
 
 ## April 21, 2017
 
