@@ -1,3 +1,5 @@
+Apr 24, 2017 - Presented IngrediScan. Releasing 1.0 Version today.
+
 Apr 7, 2017 - Released RC1 apk to GH. UI for searching is still a bit off.
 
 Mar 31, 2017 - Increased search parameters. UI is off though.
