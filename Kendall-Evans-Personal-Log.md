@@ -1,5 +1,20 @@
 # Spring Semester 
 
+## April 23, 2017
+
+Delete is finally finished. Solved Null reference/KeyNotFound exceptions by loading data to the project rather than loading from firebase. Solved 401 Authorization error as well. 
+
+## April 21, 2017
+
+Tonight is our presentation! 
+Delete is mostly implemented. Currently having issues with deleting multiple times with the app open. 
+General bug fixes on the Add method as well. 
+
+## April 17, 2017
+
+Working on implementing the delete function. Main issue is after items are removed the list doesn't 
+repopulate properly. 
+
 ## April 10, 2017
 
 Issues with VS finally solved, had to uninstall and upgrade to VS2017.  
