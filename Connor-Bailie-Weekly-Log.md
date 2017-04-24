@@ -1,3 +1,11 @@
+### April 17th
+Presented presentation
+Finished settings search
+added trivia and joke feature to about page. 
+
+### April 10th
+begin preparing for the presentation
+
 ### April 3rd
 Worked on Searching for settings, made some progress
 
