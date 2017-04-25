@@ -1,3 +1,6 @@
+### April 24th, 2017
+Last bugs fixed and last features added. 1.0 release is now live.
+
 ### April 17th, 2017
 With the 1.0 release coming up this Friday, the main goal for the upcoming week will be to finish up any remaining issues and to create the presentation. I found several bugs in in Karte, and reported them to the Karte team via GitHub issues.
 
